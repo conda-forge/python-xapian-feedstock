@@ -9,7 +9,6 @@ source:
   url: https://oligarchy.co.uk/xapian/{{ version }}/xapian-bindings-{{ version }}.tar.xz
   sha256: 89204205cb711b0b2ed53955ffc6b46c646c1a449c4da93abc1d4bbb9ae2e93a
   patches:
-    - patches/py315-finalization-workaround.patch
 
 build:
   number: 0
